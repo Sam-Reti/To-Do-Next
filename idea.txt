@@ -1,0 +1,12 @@
+To do list 
+
+1. create a new todo list 
+2. create new list item 
+3. enter a title//description
+4. check off item 
+5. checked off goes to done list
+6. ability to save
+
+name list 
+save list 
+--add other ideas here -- 
